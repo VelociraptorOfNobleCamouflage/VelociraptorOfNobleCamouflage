@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hello world, I'm VelociraptorOfNobleCamouflage
 
-<!--
-**VelociraptorOfNobleCamouflage/VelociraptorOfNobleCamouflage** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Minimal code, maximal vibes. Technical writer.
 
-Here are some ideas to get you started:
+> Weekend hacker. | Game developer • C++ • native Mandarin, fluent Hindi • bouldering 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a technical writer. Always tinkering. Based in Toronto, ON, Canada.
+
+**What are you working on right now?**
+Building a tool that scratches my own itch; Learning PHP and Ruby; Exploring APIs.
+
+**What do you do outside of code?**
+Into guitar. Will happily debate editor themes.
+
+**What do you work with?**
+Rust, C, C++ & Python, Python, TypeScript, Python & PyTorch, Kotlin.
+
+**Any fun fact?**
+My side projects have side projects.
+
+**What are you interested in?**
+Mostly Python and automation.
